@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@plugin "daisyui";
+
+/* Ensure proper theme colors */
+@layer base {
+  html,
+  body {
+    @apply bg-base-100 text-base-content;
+  }
+}
